@@ -1,0 +1,261 @@
+{
+  "report_week": {
+    "label": "2011-W48",
+    "week_start": "2011-11-28",
+    "week_end": "2011-12-04"
+  },
+  "prior_week_label": "2011-W47",
+  "ly_week_label": "2010-W48",
+  "current": {
+    "net_sales": 306111.77,
+    "gross_sales": 309378.44,
+    "core_sales": 279731.72,
+    "large_order_sales": 29646.72,
+    "large_orders": 5.0,
+    "cancelled_value": 3266.67,
+    "orders": 663.0,
+    "units": 156349.0,
+    "aov": 466.6341,
+    "units_per_order": 235.8205,
+    "avg_unit_price": 1.9788,
+    "active_customers": 514.0,
+    "new_reactivated_customers": 59.0,
+    "retained_customers": 455.0,
+    "first_time_customers": 31.0,
+    "cancel_rate": 0.0106,
+    "international_share": 0.0953,
+    "guest_share": 0.2022,
+    "large_order_share": 0.0958,
+    "trading_days": 6.0
+  },
+  "prior_week": {
+    "net_sales": 295233.31,
+    "gross_sales": 302392.22,
+    "core_sales": 243025.26,
+    "large_order_sales": 59366.96,
+    "large_orders": 9.0,
+    "cancelled_value": 7158.91,
+    "orders": 616.0,
+    "units": 154803.0,
+    "aov": 490.8965,
+    "units_per_order": 251.3036,
+    "avg_unit_price": 1.9534,
+    "active_customers": 492.0,
+    "new_reactivated_customers": 77.0,
+    "retained_customers": 415.0,
+    "first_time_customers": 37.0,
+    "cancel_rate": 0.0237,
+    "international_share": 0.1216,
+    "guest_share": 0.1937,
+    "large_order_share": 0.1963,
+    "trading_days": 6.0
+  },
+  "last_year": {
+    "net_sales": 309008.89,
+    "gross_sales": 317175.27,
+    "core_sales": 261576.46,
+    "large_order_sales": 55598.81,
+    "large_orders": 6.0,
+    "cancelled_value": 8166.38,
+    "orders": 652.0,
+    "units": 156782.0,
+    "aov": 486.4651,
+    "units_per_order": 240.4632,
+    "avg_unit_price": 2.023,
+    "active_customers": 465.0,
+    "new_reactivated_customers": 61.0,
+    "retained_customers": 404.0,
+    "first_time_customers": 54.0,
+    "cancel_rate": 0.0257,
+    "international_share": 0.1576,
+    "guest_share": 0.1805,
+    "large_order_share": 0.1753,
+    "trading_days": 6.0
+  },
+  "wow": {
+    "net_sales": 0.0368,
+    "orders": 0.0763,
+    "aov": -0.0494,
+    "active_customers": 0.0447,
+    "core_sales": 0.151
+  },
+  "yoy": {
+    "net_sales": -0.0094,
+    "core_sales": 0.0694,
+    "orders": 0.0169,
+    "aov": -0.0408,
+    "active_customers": 0.1054,
+    "new_reactivated_customers": -0.0328,
+    "cancel_rate_bps": -151.9,
+    "international_share_pts": -6.2
+  },
+  "bridge_yoy_week": {
+    "base_net_sales": 309008.89,
+    "volume_effect": 5351.12,
+    "basket_size_effect": -6227.09,
+    "price_mix_effect": -6920.86,
+    "cancellation_effect": 4899.71,
+    "current_net_sales": 306111.77,
+    "total_change": -2897.12
+  },
+  "bridge_wow_week": {
+    "base_net_sales": 295233.31,
+    "volume_effect": 23072.13,
+    "basket_size_effect": -20052.18,
+    "price_mix_effect": 3966.26,
+    "cancellation_effect": 3892.24,
+    "current_net_sales": 306111.77,
+    "total_change": 10878.46
+  },
+  "trailing": {
+    "weeks": 13,
+    "current_range": [
+      "2011-W36",
+      "2011-W48"
+    ],
+    "ly_range": [
+      "2010-W36",
+      "2010-W48"
+    ],
+    "current": {
+      "net_sales": 3536413.01,
+      "gross_sales": 3620898.3,
+      "core_sales": 3050865.58,
+      "large_order_sales": 570032.72,
+      "orders": 6683.0,
+      "cancelled_value": 84485.29,
+      "new_reactivated_sales": 452455.46,
+      "retained_sales": 2650719.7,
+      "guest_sales": 517723.14,
+      "international_sales": 509232.31
+    },
+    "last_year": {
+      "net_sales": 3377568.22,
+      "gross_sales": 3467475.89,
+      "core_sales": 2965471.18,
+      "large_order_sales": 502004.71,
+      "orders": 6953.0,
+      "cancelled_value": 89907.67,
+      "new_reactivated_sales": 488335.8,
+      "retained_sales": 2533707.76,
+      "guest_sales": 445432.33,
+      "international_sales": 471876.96
+    },
+    "yoy": {
+      "net_sales": 0.047,
+      "gross_sales": 0.0442,
+      "core_sales": 0.0288,
+      "large_order_sales": 0.1355,
+      "orders": -0.0388,
+      "cancelled_value": -0.0603,
+      "new_reactivated_sales": -0.0735,
+      "retained_sales": 0.0462,
+      "guest_sales": 0.1623,
+      "international_sales": 0.0792
+    },
+    "customers": {
+      "active": 2867,
+      "new_reactivated": 993,
+      "retained": 1874,
+      "first_time_in_data": 595
+    },
+    "customers_ly": {
+      "active": 2884,
+      "new_reactivated": 972,
+      "retained": 1912,
+      "first_time_in_data": 944
+    },
+    "bridge": {
+      "base_net_sales": 3377568.22,
+      "volume_effect": -134649.57,
+      "basket_size_effect": 138120.26,
+      "price_mix_effect": 149951.72,
+      "cancellation_effect": 5422.38,
+      "current_net_sales": 3536413.01,
+      "total_change": 158844.79
+    },
+    "large_order_share": 0.1574,
+    "large_order_share_ly": 0.1448,
+    "weekly_large_order_share_min": 0.0284,
+    "weekly_large_order_share_max": 0.229
+  },
+  "movers_up": [
+    {
+      "stock_code": "23084",
+      "description": "RABBIT NIGHT LIGHT",
+      "net_sales_cw": 9246.92,
+      "net_sales_ly": 0.0,
+      "change": 9246.92
+    },
+    {
+      "stock_code": "23582",
+      "description": "VINTAGE DOILY JUMBO BAG RED",
+      "net_sales_cw": 3406.58,
+      "net_sales_ly": 0.0,
+      "change": 3406.58
+    },
+    {
+      "stock_code": "23355",
+      "description": "HOT WATER BOTTLE KEEP CALM",
+      "net_sales_cw": 2603.38,
+      "net_sales_ly": 0.0,
+      "change": 2603.38
+    },
+    {
+      "stock_code": "22197",
+      "description": "SMALL POPCORN HOLDER",
+      "net_sales_cw": 2854.63,
+      "net_sales_ly": 666.69,
+      "change": 2187.94
+    },
+    {
+      "stock_code": "21166",
+      "description": "COOK WITH WINE METAL SIGN",
+      "net_sales_cw": 2417.11,
+      "net_sales_ly": 280.24,
+      "change": 2136.87
+    }
+  ],
+  "movers_down": [
+    {
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "net_sales_cw": 3077.34,
+      "net_sales_ly": 11399.57,
+      "change": -8322.23
+    },
+    {
+      "stock_code": "84029E",
+      "description": "RED WOOLLY HOTTIE WHITE HEART.",
+      "net_sales_cw": 1529.59,
+      "net_sales_ly": 4499.76,
+      "change": -2970.17
+    },
+    {
+      "stock_code": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "net_sales_cw": 1949.84,
+      "net_sales_ly": 4203.64,
+      "change": -2253.8
+    },
+    {
+      "stock_code": "79321",
+      "description": "CHILLI LIGHTS",
+      "net_sales_cw": 1717.92,
+      "net_sales_ly": 3964.36,
+      "change": -2246.44
+    },
+    {
+      "stock_code": "22837",
+      "description": "HOT WATER BOTTLE BABUSHKA",
+      "net_sales_cw": 0.0,
+      "net_sales_ly": 1955.52,
+      "change": -1955.52
+    }
+  ],
+  "data_notes": {
+    "complete_weeks": 104,
+    "first_week": "2009-W50",
+    "last_week": "2011-W48"
+  }
+}

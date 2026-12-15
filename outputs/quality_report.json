@@ -1,0 +1,97 @@
+[
+  {
+    "check": "raw file has the expected row count",
+    "passed": true,
+    "detail": "1,067,371 rows"
+  },
+  {
+    "check": "every raw row is either a duplicate or classified",
+    "passed": true,
+    "detail": "1,067,371 = 34,335 duplicates + 1,033,036 classified"
+  },
+  {
+    "check": "fact table holds every kept row",
+    "passed": true,
+    "detail": "1,021,208 rows"
+  },
+  {
+    "check": "sale lines have positive quantity and price",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "cancellation lines have negative quantity",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "line value equals quantity x price (to the penny)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "every fact week exists in dim_week",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "every identified customer exists in dim_customer",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "every stock code exists in dim_product",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "week_start is always a Monday",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "weeks are contiguous (no gaps)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "weekly net sales add up to the fact table",
+    "passed": true,
+    "detail": "fact 18,926,873.92 vs weekly 18,926,873.92"
+  },
+  {
+    "check": "each customer has exactly one first-order week",
+    "passed": true,
+    "detail": "5,852 customers, 5,852 first-order counts"
+  },
+  {
+    "check": "new/reactivated + retained = active customers",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "first-time customers are a subset of new/reactivated",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "customer-type sales add up to gross sales",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "core + large-order sales = gross sales",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "every complete week has orders",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "check": "cancelled value is never negative",
+    "passed": true,
+    "detail": ""
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "step": "raw rows",
+    "rows": 1067371
+  },
+  {
+    "step": "dropped exact duplicate rows",
+    "rows": 34335
+  },
+  {
+    "step": "line_type = sale",
+    "rows": 1003294
+  },
+  {
+    "step": "line_type = cancellation",
+    "rows": 17914
+  },
+  {
+    "step": "line_type = non_merch",
+    "rows": 5867
+  },
+  {
+    "step": "line_type = adjustment",
+    "rows": 6
+  },
+  {
+    "step": "line_type = zero_price",
+    "rows": 2569
+  },
+  {
+    "step": "line_type = stock_adjustment",
+    "rows": 3386
+  },
+  {
+    "step": "rows kept for metrics (sales + cancellations)",
+    "rows": 1021208
+  }
+]
