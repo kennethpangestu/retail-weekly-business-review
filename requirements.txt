@@ -1,0 +1,6 @@
+pandas>=2.0
+openpyxl>=3.1
+matplotlib>=3.7
+pytest>=7.4
+# only used if the UCI download fails and the GitHub mirror is used instead
+pyreadr>=0.5
