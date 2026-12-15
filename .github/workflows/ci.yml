@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+
+  pipeline-and-vba:
+    # Runs the whole pipeline on the 2% test sample, then runs the VBA module in LibreOffice.
+    runs-on: ubuntu-24.04
+    env:
+      WBR_RAW_CSV: tests/fixtures/online_retail_sample.csv.gz
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install LibreOffice and Python packages (system Python, needed for the uno bridge)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q libreoffice-calc-nogui python3-uno python3-pip
+          sudo python3 -m pip install --break-system-packages -q pandas openpyxl matplotlib
+      - run: python3 -m wbr.load
+      - run: python3 -m wbr.quality
+      - run: python3 -m wbr.metrics
+      - run: python3 -m wbr.excel_report
+      - run: python3 tools/check_vba.py
