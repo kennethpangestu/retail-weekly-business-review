@@ -7,8 +7,11 @@ watch items.
 Built on two years of real transactions (1,067,371 invoice lines, December 2009 to December 2011) from the
 [UCI Online Retail II dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii).
 
+**Interactive dashboard:** [Retail Weekly Business Review on Tableau Public](https://public.tableau.com/app/profile/kenneth.pangestu/viz/RetailWeeklyBusinessReview/Dashboard1)
+
 | Deliverable | Where |
 |---|---|
+| Interactive WBR dashboard | [Tableau Public](https://public.tableau.com/app/profile/kenneth.pangestu/viz/RetailWeeklyBusinessReview/Dashboard1) |
 | Written WBR for week 48 of 2011 | [`reports/wbr_2011-W48.md`](reports/wbr_2011-W48.md) |
 | Excel report (pick a week, everything updates) | [`outputs/WBR_report.xlsx`](outputs/WBR_report.xlsx) |
 | VBA macros: refresh, status flags, alerts, commentary, pivot, PDF | [`excel/WBR_Macros.bas`](excel/WBR_Macros.bas) |

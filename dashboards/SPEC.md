@@ -1,5 +1,10 @@
 # Tableau dashboard spec
 
+The published dashboard is on
+[Tableau Public](https://public.tableau.com/app/profile/kenneth.pangestu/viz/RetailWeeklyBusinessReview/Dashboard1).
+It follows this spec with a few changes: a scorecard table instead of KPI tiles, a core vs large-order
+sales chart in place of the country view, and a 13-week revenue bridge.
+
 Build this in Tableau Public from the two extracts in this folder (both are created by `make all`).
 
 | File | Grain | Use |
